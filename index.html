@@ -85,12 +85,12 @@
 }
 
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
-html{scroll-behavior:smooth;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
 body{
   font-family:'Inter',sans-serif;
   background:var(--bg);
   color:var(--text);
-  overflow-x:hidden;
+  overflow-x:hidden;overflow-x:clip;
   line-height:1.6;
   -webkit-font-smoothing:antialiased;
 }
@@ -756,7 +756,7 @@ body{
   }
 
   /* hero */
-  .hero-inner{grid-template-columns:1fr;padding:0 24px 64px;}
+  .hero-inner{grid-template-columns:1fr;padding:104px 24px 64px;}
   .hero-right{flex-direction:row;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:24px;}
   .hero-divider{width:60px;height:1px;}
   .hero-stat{text-align:left;}
@@ -825,6 +825,7 @@ body{
   .modal{padding:32px 20px;}
 
   /* schedule */
+  .day-tabs{display:grid;grid-template-columns:repeat(3,1fr);width:100%;border-radius:22px;}
   .day-tab{padding:8px 13px;font-size:.76rem;}
   .h-table th,.h-table td{padding:12px 14px;}
 }
@@ -838,7 +839,8 @@ body{
   .day-tab{padding:7px 11px;font-size:.72rem;}
   .form-card{padding:20px 14px;}
   .modal{padding:28px 16px;}
-  .h-table th,.h-table td{padding:10px 12px;font-size:.8rem;}
+  .h-table th,.h-table td{padding:10px 7px;font-size:.76rem;}
+  .h-table .btn{padding:8px 11px;font-size:.74rem;}
 }
 </style>
 </head>
